@@ -1,3 +1,8 @@
+# German Translation from Animetosho (https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads)
+# Deutsche Übersetzung von Animetosho (https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads)
+
+***
+
 # Ziel ist es, das "Entpacken" überflüssig zu machen - keine RARtarded Uploads mehr
 
 Viele Usenet-Uploads werden in geteilte RAR-Archive verpackt, da dies als eine Praxis verankert zu sein scheint, die Uploader tun sollten. Dies zwingt die Downloader dazu, das Gegenteil zu tun, wobei einige sogar ein eigenes "Entpackungslaufwerk" haben, nur um den Prozess zu beschleunigen. Das führt zu der Frage: **Warum laden die Leute immer noch gesplittete RARs hoch, und warum stellen nur wenige diese Praxis in Frage?**
