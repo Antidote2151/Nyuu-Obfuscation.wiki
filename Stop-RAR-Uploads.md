@@ -246,6 +246,8 @@ Es gibt viele Vorteile, wenn man gesplittete RARs loswird, und praktisch wenig G
 
 Große Innovationen entstehen nur, wenn Menschen keine Angst haben, Dinge anders zu machen](Stop-RAR-Uploads_images/innovation.jpg)
 
+![](https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads_images/innovation.jpg)
+
 Heutzutage werden bei der Erstellung von Torrents nur noch selten geteilte RARs verwendet, und das aus gutem Grund. Das Gleiche sollte für das Usenet gelten.
 
 ## Diskussion
