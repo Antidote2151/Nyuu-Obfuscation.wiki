@@ -7,13 +7,15 @@
 
 Viele Usenet-Uploads werden in geteilte RAR-Archive verpackt, da dies als eine Praxis verankert zu sein scheint, die Uploader tun sollten. Dies zwingt die Downloader dazu, das Gegenteil zu tun, wobei einige sogar ein eigenes "Entpackungslaufwerk" haben, nur um den Prozess zu beschleunigen. Das führt zu der Frage: **Warum laden die Leute immer noch gesplittete RARs hoch, und warum stellen nur wenige diese Praxis in Frage?**
 
+![](https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads_images/blindfollow.jpg)
+
 Dieser Artikel soll diese gängige Praxis in Frage stellen und Sie hoffentlich davon überzeugen, dass sie in den allermeisten Fällen einfach keinen Sinn macht.
 
 ## Vorteile der Beseitigung von geteilten RARs
 
 Warum also sollte man sich überhaupt die Mühe machen, ein bewährtes Verfahren zu ändern? Aus technischer Sicht vereinfacht die Abschaffung eines völlig unnötigen Schritts **Prozesse, reduziert Fehler, verbessert die Effizienz und kann sogar neue Möglichkeiten eröffnen**.
 
-Das RARndabout](Stop-RAR-Uploads_images/rarndabout.png)
+![](https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads_images/rarndabout.png)
 
 Zu den Vorteilen gehören im Einzelnen:
 
@@ -40,7 +42,7 @@ Leider ist eine Menge (ganzheitlich unnötiger) technischer Aufwand in die Unter
 
 Warum also versuchen die Leute trotz der Vorteile nicht, diese zu nutzen und Uploads immer noch in geteilte RARs zu verpacken? Ich habe alle möglichen fragwürdigen Gründe gesehen, die angeführt wurden, zusammen mit verschiedenen Missverständnissen, also lassen Sie uns diese durchgehen und ausräumen.
 
-Realität vs. Mythos](Stop-RAR-Uploads_images/myth.jpg)
+![](https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads_images/myth.jpg)
 
 ### Das Aufteilen von Dateien beschleunigt das Hoch- und Herunterladen
 
@@ -174,7 +176,7 @@ Als Uploader sollten Sie sich keine Gedanken über die Größenbeschränkung von
 
 ### Tu es [weil *jeder* [sonst] es tut] (https://www.reddit.com/r/usenet/comments/fxer93/proper_way_to_splitpar_for_uploading/fmtx1t1/)
 
-[Die Mehrheit hat immer Unrecht](Stop-RAR-Uploads_images/doopposite.jpg)
+![](https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads_images/doopposite.jpg)
 
 ### Noooooo, ihr könnt mir meine Identität als Pirat nicht nehmen!
 
