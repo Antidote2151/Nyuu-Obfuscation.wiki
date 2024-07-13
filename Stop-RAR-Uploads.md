@@ -1,5 +1,5 @@
-# German Translation from Animetosho (https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads)
-# Deutsche Übersetzung von Animetosho (https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads)
+## German Translation from Animetosho (https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads)
+## Deutsche Übersetzung von Animetosho (https://github.com/animetosho/Nyuu/wiki/Stop-RAR-Uploads)
 
 ***
 
